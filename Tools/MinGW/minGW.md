@@ -1,4 +1,4 @@
-## Jak se dostannu na úroveň Documnts v MinGW?
+## Jak se dostannu na úroveň Documents v MinGW?
 
 cd /c/users/jonas/OneDrive/Dokumenty
 
