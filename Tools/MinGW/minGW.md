@@ -27,3 +27,11 @@ $ cd Github-Tests-Tools
 Změníme řádek v editoru na např:<br>
 toto je test3
 <br><br>
+
+## Před commitem musíme:
+$ git add test.txt
+<br><br>
+
+## Committujeme soubor
+$ git commit -m "Zmenen text"
+<br><br>
