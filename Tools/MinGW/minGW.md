@@ -20,5 +20,5 @@ $ cd Github-Tests-Tools
 ## Editace ve vim
 - Do režimu pro editaci, napíšeme i <br>
 - Pro výstup z editace, stiskneme Esc <br>
-- Pro uložení a uzavření editoru, napíšeme :qw
+- Pro uložení a uzavření editoru, napíšeme :wq
 <br><br>
