@@ -12,6 +12,13 @@ $ pacman -S git <br>
 $ git --version
 <br><br>
 
-## Clonování projektu z Gitu do dané složky + vstup do složky (kterou klonujeme)
+## Klonování projektu z Gitu do dané složky + vstup do složky (kterou klonujeme)
 $ git clone hhttps://github.com/jonasRower/Github-Tests-Tools.git
 $ cd Github-Tests-Tools
+<br><br>
+
+## Editace ve vim
+Do režimu pro editaci napíšeme i <br>
+Pro výstup z editace stiskneme Esc <br>
+Pro uložení a uzavření editoru napíšeme :qw
+<br><br>
