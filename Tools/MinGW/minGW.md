@@ -22,3 +22,8 @@ $ cd Github-Tests-Tools
 - Pro výstup z editace, stiskneme Esc <br>
 - Pro uložení a uzavření editoru, napíšeme :wq
 <br><br>
+
+## Editujeme řádek ve vim
+Změníme řádek v editoru na např:<br>
+toto je test3
+<br><br>
