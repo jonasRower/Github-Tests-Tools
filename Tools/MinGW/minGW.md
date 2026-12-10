@@ -35,3 +35,8 @@ $ git add test.txt
 ## Committujeme soubor
 $ git commit -m "Zmenen text"
 <br><br>
+
+## Pokud naskočí chyba: *** Please tell me who you are.
+Postup je zde: <br>
+https://stackoverflow.com/questions/11656761/git-please-tell-me-who-you-are-error
+
