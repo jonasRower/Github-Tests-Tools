@@ -7,5 +7,6 @@ $ pacman -S git <br>
 $ git --version
 <br><br>
 
-## Clonování projektu z Gitu do dané složky
+## Clonování projektu z Gitu do dané složky + vstup do složky (kterou klonujeme)
 $ git clone hhttps://github.com/jonasRower/Github-Tests-Tools.git
+$ cd Github-Tests-Tools
